@@ -1,6 +1,5 @@
 import httpx
 from django.conf import settings
-
 FALLBACK_PILLARS = [
     {
         "slug": "data-analytics-ai-solutions",
